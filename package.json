@@ -1,5 +1,5 @@
 {
-  "name": "sh-brief-forge",
+  "name": "dsh-brief-forge",
   "version": "0.1.0",
   "private": true,
   "description": "需求 → 提示词包：一句话说想要什么，锻造成可直接喂给生图模型的提示词包（或表格的规格卡）。",
@@ -26,12 +26,12 @@
   "engines": {
     "dsh": "^0.3.0-rc.4"
   },
-  "homepage": "https://github.com/orca-not-a-whale/sh-brief-forge#readme",
+  "homepage": "https://github.com/orca-not-a-whale/dsh-brief-forge#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/orca-not-a-whale/sh-brief-forge.git"
+    "url": "git+https://github.com/orca-not-a-whale/dsh-brief-forge.git"
   },
   "bugs": {
-    "url": "https://github.com/orca-not-a-whale/sh-brief-forge/issues"
+    "url": "https://github.com/orca-not-a-whale/dsh-brief-forge/issues"
   }
 }
