@@ -1,0 +1,29 @@
+{
+  "name": "dsh-brief-forge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "需求 → 提示词包：一句话说想要什么，锻造成可直接喂给生图模型的提示词包（或表格的规格卡）。",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}

@@ -1,0 +1,5 @@
+# dsh-brief-forge：需求 → 提示词包（Host-only，工具名 prompt_forge）
+- insert:
+    - id: dsh-brief-forge
+      name: dsh-brief-forge
+      config: {}

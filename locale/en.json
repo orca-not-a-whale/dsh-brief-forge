@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Brief forge",
+    "description": "One-line brief → ready-to-use prompt packs. Tool prompt_forge: forge turns a goal like \"Spring Festival greeting, two whale maids\" into three prompt packs (scenario hints for greeting/avatar/sticker/poster/manga/wallpaper/product plus three styles: clean illustration, cinematic photo, flat poster) with composition, lighting, aspect ratio and what to avoid, and ready generate_image arguments; table returns a spec card for tables/docs; templates lists them. It only writes the prompt — actual generation belongs to dsh-image-gen."
+  }
+}
