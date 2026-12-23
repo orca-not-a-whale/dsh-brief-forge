@@ -1,4 +1,4 @@
-# dsh-brief-forge · 需求锻词坊
+# sh-brief-forge · 需求锻词坊
 
 一句话说想要什么，锻成能直接喂给模型的**提示词包**。给 [DeepSeek Harness](https://github.com/deepseek-ai) 用的 Host 插件，挂一个工具 **`prompt_forge`**。
 
@@ -7,7 +7,7 @@
 ## 为什么有它
 
 做图最烦的不是「生成」，是**把一句话写成一整段提示词**——构图、光线、风格、比例、别到手、别写糊字……
-`dsh-brief-forge` 把这一步做成模板：你说「春节贺图，两个鲸鱼女仆」，它给你三套可以直接用的提示词包。
+`sh-brief-forge` 把这一步做成模板：你说「春节贺图，两个鲸鱼女仆」，它给你三套可以直接用的提示词包。
 
 它的边界很清楚：**只管「怎么说」，不管「怎么画」**。真正生图交给 [dsh-image-gen](https://www.npmjs.com/package/dsh-image-gen) 的 `generate_image` / `edit_image`。
 
@@ -57,4 +57,4 @@
 
 ## English (short)
 
-`dsh-brief-forge` is an unofficial DeepSeek Harness plugin exposing a `prompt_forge` tool: turn a one-line brief into three ready-to-use prompt packs (scenario hints for greeting/avatar/sticker/poster/manga/wallpaper/product, three styles: clean illustration, cinematic photo, flat poster) with aspect ratio, an "avoid" list, and ready `generate_image` arguments. `table` returns a spec card for tables/docs instead. It only writes the prompt; actual image generation is left to dsh-image-gen. MIT.
+`sh-brief-forge` is an unofficial DeepSeek Harness plugin exposing a `prompt_forge` tool: turn a one-line brief into three ready-to-use prompt packs (scenario hints for greeting/avatar/sticker/poster/manga/wallpaper/product, three styles: clean illustration, cinematic photo, flat poster) with aspect ratio, an "avoid" list, and ready `generate_image` arguments. `table` returns a spec card for tables/docs instead. It only writes the prompt; actual image generation is left to dsh-image-gen. MIT.
